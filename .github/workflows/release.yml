@@ -12,10 +12,10 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@v7.0.1
 
       - name: Install rig (binary, JVM, cache)
-        uses: brutasse/setup-rig@b204f6b12fde6574ebbebe0227fcaaa10391882f # v2.0.0
+        uses: brutasse/setup-rig@v2.0.0
         with:
           version: v0.5.1
 
@@ -36,10 +36,10 @@ jobs:
     env:
       PIER: http://194.182.165.182
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@v7.0.1
 
       - name: Install rig (binary, JVM, cache)
-        uses: brutasse/setup-rig@b204f6b12fde6574ebbebe0227fcaaa10391882f # v2.0.0
+        uses: brutasse/setup-rig@v2.0.0
         with:
           version: v0.5.1
 
